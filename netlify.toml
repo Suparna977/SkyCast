@@ -1,0 +1,5 @@
+[build]
+  # Install from the lockfile first, so the build also works in environments
+  # that run this command without a separate dependency install step.
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
