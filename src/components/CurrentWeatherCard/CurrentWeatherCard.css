@@ -1,0 +1,183 @@
+.card.current-weather-card {
+  display: block;
+  width: 100%;
+  min-height: 150px;
+  padding: 18px 26px;
+  border-radius: 14px;
+  background: linear-gradient(110deg, #2875c7, #65a8e8);
+  color: #ffffff;
+}
+
+.current-weather-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  min-height: 120px;
+}
+
+.current-weather-left {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Location */
+.current-location {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.location-icon {
+  width: 15px;
+  height: 15px;
+  stroke-width: 3;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+/* Date */
+.current-date {
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Temperature and condition */
+.current-temp-row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 2px;
+}
+
+.current-temperature h1 {
+  margin: 0;
+  font-size: 54px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -2px;
+  color: #ffffff;
+}
+
+.current-condition {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.current-condition h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.current-condition p {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* High and low temperatures */
+.high-low {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 3px;
+}
+
+.high-low-line {
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Weather illustration */
+.weather-art {
+  position: relative;
+  width: 150px;
+  height: 120px;
+  flex-shrink: 0;
+}
+.current-weather-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+
+  border-radius: 16px;
+
+  background: linear-gradient(
+    115deg,
+    #256fc4 0%,
+    #428fd9 55%,
+    #70b8ed 100%
+  );
+
+  color: white;
+}
+
+/* Decorative background layer */
+.weather-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+
+  pointer-events: none;
+}
+
+/* SVG fills the entire weather card */
+.weather-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Keep weather information above the background */
+.weather-content {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+  .weather-art {
+    width: 120%;
+    margin-left: 10%;
+    opacity: 0.8;
+  }
+}
+
+@media (max-width: 480px) {
+  .weather-art {
+    width: 150%;
+    margin-left: 15%;
+    opacity: 0.55;
+  }
+}
+.weather-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.weather-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.7;
+}
+.weather-art {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

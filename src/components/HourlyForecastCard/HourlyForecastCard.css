@@ -1,0 +1,156 @@
+
+/* Main card */
+.hourly-card {
+  padding: 18px 20px 12px;
+}
+
+/* Card heading */
+.hourly-card .card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5ebf4;
+}
+
+/* Clock icon */
+.hourly-card .heading-mark {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #8da0bb;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.hourly-card .clock-mark {
+  border-radius: 50%;
+  position: relative;
+}
+
+.hourly-card .clock-mark::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 7px;
+  background: #8da0bb;
+  left: 8px;
+  top: 3px;
+}
+
+.hourly-card .clock-mark::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 2px;
+  background: #8da0bb;
+  left: 8px;
+  top: 9px;
+}
+
+/* Heading text */
+.hourly-card .heading-placeholder {
+  font-size: 15px;
+  font-weight: 700;
+  color: #142342;
+  width: auto;
+  height: auto;
+}
+
+/* Next 12 Hours */
+.hourly-card .heading-action {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 600;
+  color: #71809a;
+  white-space: nowrap;
+  width: auto;
+  height: auto;
+  background: none;
+  border-radius: 0;
+}
+/* Hourly forecast container */
+.hourly-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+}
+
+/* Individual hourly item */
+.hourly-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Time */
+.hourly-time {
+  font-size: 11px;
+  font-weight: 500;
+  color: #142342;
+  white-space: nowrap;
+}
+
+/* Weather icon */
+.hourly-weather-icon {
+  width: 24px;
+  height: 24px;
+  color: #347fe2;
+  stroke-width: 1.8;
+}
+.hourly-weather-icon {
+  width: 24px;
+  height: 24px;
+  stroke-width: 1.8;
+}
+
+.hourly-weather-icon.sunny {
+  color: #f5b82e;
+}
+
+.hourly-weather-icon.cloudy {
+  color: #8296b2;
+}
+
+.hourly-weather-icon.rainy {
+  color: #347fe2;
+}
+
+/* Temperature */
+.hourly-temp {
+  font-size: 13px;
+  font-weight: 700;
+  color: #142342;
+}
+.hourly-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.hourly-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: -5px;
+  top: 0;
+  height: 65px;
+  width: 1px;
+  background: #edf0f5;
+}
+.hourly-chart {
+  width: 100%;
+  margin-top: 18px;
+  overflow: hidden;
+}
+
+.hourly-chart svg {
+  display: block;
+}

@@ -1,0 +1,51 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.dashboard {
+  width: min(1440px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 24px 0 42px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(320px, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-top: 20px;
+}
+
+.dashboard-main,
+.dashboard-side {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .dashboard {
+    width: min(100% - 36px, 720px);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .dashboard {
+    width: calc(100% - 24px);
+    padding-top: 16px;
+  }
+
+  .dashboard-grid {
+    gap: 14px;
+    margin-top: 14px;
+  }
+
+  .dashboard-main,
+  .dashboard-side {
+    gap: 14px;
+  }
+}

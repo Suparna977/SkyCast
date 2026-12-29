@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #142342;
+  background: #f2f6fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --surface: rgba(255, 255, 255, 0.94);
+  --surface-border: #dce6f4;
+  --text-primary: #142342;
+  --text-muted: #71809a;
+  --blue: #347fe2;
+  --blue-soft: #e5f0ff;
+  --card-radius: 17px;
+  --card-shadow: 0 5px 18px rgba(36, 77, 132, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(207, 226, 255, 0.62), transparent 38%),
+    #f2f6fc;
+}
+
+button, input {
+  font: inherit;
+}
+
+.card {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e8eef7 25%, #f3f6fb 50%, #e8eef7 75%);
+  background-size: 200% 100%;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton {
+    animation: shimmer 2.2s ease-in-out infinite;
+  }
+  @keyframes shimmer {
+    from { background-position: 100% 0; }
+    to { background-position: -100% 0; }
+  }
+}

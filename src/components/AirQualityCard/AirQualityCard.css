@@ -1,0 +1,140 @@
+
+.air-quality-card {
+  padding: 18px 22px 24px;
+  width: 100%;
+}
+
+/* Heading */
+.air-quality-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 13px;
+  border-bottom: 1px solid #e5ebf4;
+  margin-bottom: 14px;
+}
+
+.air-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.air-title h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #142342;
+}
+
+.air-leaf-icon {
+  width: 27px;
+  height: 27px;
+  color: #236b32;
+  stroke-width: 1.8;
+}
+
+.aqi-badge {
+  padding: 7px 15px;
+  border: 1px solid #dce6f4;
+  border-radius: 22px;
+  background: #f2f6fc;
+  font-size: 12px;
+  font-weight: 600;
+  color: #263650;
+}
+
+/* AQI score and description */
+.aqi-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 14px 0 22px;
+}
+
+.aqi-score {
+  min-width: 102px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.aqi-score-good {
+  background: #dff3d7;
+  color: #216b29;
+}
+
+.aqi-score-moderate {
+  background: #e7f2d6;
+  color: #527b20;
+}
+
+.aqi-score-sensitive {
+  background: #fff1c9;
+  color: #a66b00;
+}
+
+.aqi-score-unhealthy {
+  background: #ffe0d5;
+  color: #b33e20;
+}
+
+.aqi-score-hazardous {
+  background: #f8d9e8;
+  color: #8c2854;
+}
+
+.aqi-info {
+  min-width: 0;
+}
+
+.aqi-info strong {
+  display: block;
+  font-size: 23px;
+  color: #527b20;
+}
+
+.aqi-info p {
+  margin: 3px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #53627a;
+}
+
+/* AQI gradient scale */
+.aqi-scale {
+  position: relative;
+  width: 100%;
+  height: 16px;
+}
+
+.aqi-gradient {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(
+    to right,
+    #73d69b 0%,
+    #a8df75 20%,
+    #f2dc63 40%,
+    #ffb65c 60%,
+    #f47d69 80%,
+    #e84e59 100%
+  );
+}
+
+.aqi-indicator {
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: #559c35;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+  transform: translate(-50%, -50%);
+}

@@ -1,0 +1,129 @@
+
+/* Main weekly forecast card */
+.weekly-card {
+  padding: 18px 20px 12px;
+  width: 100%;
+}
+
+/* Heading */
+.weekly-card .card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 12px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid #e5ebf4;
+}
+
+.weekly-card .calendar-mark {
+  width: 20px;
+  height: 20px;
+  color: #347fe2;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+.weekly-card .heading-placeholder {
+  width: auto;
+  height: auto;
+  font-size: 15px;
+  font-weight: 700;
+  color: #142342;
+}
+
+/* Forecast rows */
+.weekly-rows {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.weekly-row {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 40px 1.5fr 1fr;
+  align-items: center;
+  gap: 12px;
+  min-height: 36px;
+  padding: 5px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.weekly-row:last-child {
+  border-bottom: none;
+}
+
+/* Day */
+.weekly-day {
+  font-size: 12px;
+  font-weight: 600;
+  color: #263650;
+}
+
+/* Date */
+.weekly-date {
+  font-size: 11px;
+  font-weight: 400;
+  color: #71809a;
+}
+
+/* Weather icon */
+.weekly-weather-icon {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.8;
+}
+
+.weekly-weather-icon.sunny {
+  color: #f2b72e;
+}
+
+.weekly-weather-icon.cloudy {
+  color: #8296b2;
+}
+
+.weekly-weather-icon.rainy {
+  color: #347fe2;
+}
+
+/* Weather condition */
+.weekly-condition {
+  font-size: 11px;
+  font-weight: 700;
+  color: #53627a;
+}
+
+/* Temperatures */
+.weekly-temperatures {
+  font-size: 11px;
+  font-weight: 700;
+  color: #263650;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Responsive layout */
+@media (max-width: 560px) {
+  .weekly-card {
+    padding: 15px 12px;
+  }
+
+  .weekly-row {
+    grid-template-columns: 0.9fr 0.9fr 28px 1.2fr 1fr;
+    gap: 6px;
+  }
+
+  .weekly-day,
+  .weekly-condition,
+  .weekly-temperatures {
+    font-size: 10px;
+  }
+
+  .weekly-date {
+    font-size: 10px;
+  }
+
+  .weekly-weather-icon {
+    width: 19px;
+    height: 19px;
+  }
+}

@@ -1,0 +1,198 @@
+
+/* ==============================
+   MAIN HEADER
+================================ */
+
+.topbar {
+  width: 100%;
+  height: 76px;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #e1e9f5;
+  box-shadow: 0 3px 14px rgba(30, 64, 110, 0.05);
+}
+
+.topbar-inner {
+  width: min(1440px, calc(100% - 64px));
+  height: 100%;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ==============================
+   BRANDING
+================================ */
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Weather logo */
+
+.brand-icon {
+  position: relative;
+  width: 42px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.sun-icon {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+
+  top: 0;
+  right: 0;
+
+  color: #f3b83f;
+  stroke-width: 2;
+}
+
+.cloud-icon {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+
+  bottom: 0;
+  left: 0;
+
+  color: #4388e8;
+  fill: white;
+  stroke-width: 2;
+}
+
+/* SkyCast brand name */
+
+.brand-word {
+  font-size: 25px;
+  font-weight: 800;
+  color: #172b4d;
+  letter-spacing: -1px;
+  line-height: 1;
+
+  white-space: nowrap;
+}
+
+/* ==============================
+   NAVIGATION
+================================ */
+
+
+.topbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 10px 22px;
+  border: none;
+  border-radius: 30px;
+  background: transparent;
+
+  color: #172033;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: inherit;
+
+  white-space: nowrap;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.nav-link.active {
+  background: #e1edff;
+  color: #0754d6;
+  font-weight: 600;
+}
+
+.nav-link:not(.active):hover {
+  background: #edf3fb;
+}
+
+.nav-bookmark {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+}
+
+@media (max-width: 700px) {
+  .topbar-nav {
+    display: none;
+  }
+}
+
+/* Responsive navigation */
+@media (max-width: 700px) {
+  .topbar-nav {
+    display: none;
+  }
+}
+
+/* ==============================
+   PROFILE ICON
+================================ */
+
+.profile-icon {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+  background: #e5ecf7;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.profile-icon:hover {
+  background: #d9e7fa;
+}
+
+.profile-icon-svg {
+  width: 23px;
+  height: 23px;
+
+  color: #142342;
+  stroke-width: 1.8;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 700px) {
+  .topbar {
+    height: 66px;
+  }
+
+  .topbar-inner {
+    width: calc(100% - 24px);
+  }
+
+  .topbar-nav {
+    display: none;
+  }
+
+  .brand-word {
+    font-size: 22px;
+  }
+
+  .brand-icon {
+    transform: scale(0.9);
+    transform-origin: left center;
+  }
+}
